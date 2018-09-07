@@ -26,7 +26,7 @@ _**Parameters:**_<br/>
 |  **_function_release_time_**  | integer |  The systematic delay between subsequent calls to the same function. Default value is 100.|
 
 
-
+# Connection
 After initialization, next step is to establish the connection. Call the method:
 ```javascript
 wsclient.connect(callback);
