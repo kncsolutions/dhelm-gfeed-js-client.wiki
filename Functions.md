@@ -20,4 +20,15 @@ function showexchanges(response){
    console.log(response);
 }
 ```
-
+### Sample Response
+```json
+{
+"Result":[
+{"Value":"MCX"},
+{"Value":"NFO"},
+{"Value":"NSE"}
+],
+"MessageType":"ExchangesResult"
+}
+```
+[[Go to Top]](#table-of-contents)
