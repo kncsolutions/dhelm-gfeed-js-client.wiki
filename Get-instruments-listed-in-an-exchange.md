@@ -38,3 +38,19 @@ function show_instruments(response){
 "MessageType":"InstrumentsResult"
 }
 ```
+## Parameter details
+**Mandatory parameters:**
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
+
+**Optional parameters:**
+
+| Parameter Name | Type | Description|
+|:---|:---|:---|
+|  **_instrument_type_**  | String |  Name of Supported InstrumentType.E.g. FUTIDX.|
+|  **_product_**  | String |  Name of Supported Product..E.g. BANKNIFTY.|
+|  **_param.expiry_**  | String |  Value of Supported Expiry..E.g. 30AUG2018.|
+|  **_optiontype_**  | String |  Name of the option type..E.g. CE.|
+|  **_strikeprice_**  | String |  String representation of the strike price..|
