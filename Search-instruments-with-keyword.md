@@ -1,3 +1,5 @@
+
+# getInstrumentsOnSearch(param,callback)
 To search the instruments with keyword, there is _**getInstrumentsOnSearch(param,callback)**_ method, which on successful execution will return the list of instruments(max 20) matching the search keyword.<br/>
 _**Example:**_<br/>
 ```javascript
@@ -35,7 +37,7 @@ _**Sample response**_<br/>
 "MessageType":"InstrumentsOnSearchResult"
 }
 ```
-### Parameter details
+## Parameter details
 **Mandatory parameters:**
 
 | Parameter Name | Type |Description|
