@@ -3,3 +3,4 @@
 3. [Get Subscribed Exchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges)
 4. [Search instruments with keyword](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Search-instruments-with-keyword)
 5. [Get instruments listed in an exchange](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-instruments-listed-in-an-exchange)
+6. [getLastQuote(param,callback)](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Last-Quote)
