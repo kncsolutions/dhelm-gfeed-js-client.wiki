@@ -9,8 +9,8 @@ wsclient.connect(onconnected);
 function onconnected(isauthenticated){
   if(isauthenticated==true){
    wsclient.getInstrumentsOnSearch({
-      exchange: "NSE",
-      search_word:"SBIN"
+      exchange: "NFO",
+      search_word:"NIF"
     },show_instruments_on_search);
   }
 }
@@ -18,5 +18,20 @@ function onconnected(isauthenticated){
 function show_instruments_on_search(response){
   console.log("\n\n*****LIST OF INSTRUMENTS ON SEARCH*****\n\n");
    console.log(response);
+}
+```
+_**Sample response**_<br/>
+```json
+{
+"Request":{
+"Exchange":"NFO",
+"Search":"NIF",
+"MessageType":"GetInstrumentsOnSearch"
+},
+"Result":[
+{"Identifier":"OPTIDX_NIFTY_28DEC2017_CE_10000","Name":"OPTIDX","Expiry":"28Dec2017","StrikePrice":10000.0,"Product":"NIFTY","PriceQuotationUnit":"","OptionType":"CE","ProductMonth":"28Dec2017","UnderlyingAsset":"","UnderlyingAssetExpiry":"","IndexName":""}
+{"Identifier":"OPTIDX_NIFTY_28DEC2017_PE_8500","Name":"OPTIDX","Expiry":"28Dec2017","StrikePrice":8500.0,"Product":"NIFTY","PriceQuotationUnit":"","OptionType":"PE","ProductMonth":"28Dec2017","UnderlyingAsset":"","UnderlyingAssetExpiry":"","IndexName":""}
+],
+"MessageType":"InstrumentsOnSearchResult"
 }
 ```
