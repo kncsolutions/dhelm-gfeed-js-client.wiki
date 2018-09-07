@@ -1,7 +1,4 @@
-You have a list of functions to get corresponding responses for different requests. The responses will be passed through callback.
-##### Table of Contents 
-1. [Get Exchanges](#getExchanges(callback))
-2. [Get Instruments on Search](#getInstrumentsOnSearch(param,callback))
+To get the list of subscribed exchanges you have getExchnages function.
 ### getExchanges(callback)
 **Example:**
 ```javascript
@@ -33,4 +30,3 @@ function showexchanges(response){
 }
 ```
 [[Go to Top]](#table-of-contents)
-### getInstrumentsOnSearch(param,callback)
