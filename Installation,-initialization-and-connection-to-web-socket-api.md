@@ -7,4 +7,17 @@ var wsclient = new DhelmGfeed({
 });
 ```
 **"WEB SOCKET ENDPOINT URL"**-You will get on subscription.<br/>
-**"API KEY"**-Your api key to connect to the web socket. 
+**"API KEY"**-Your api key to connect to the web socket.<br/>
+
+After initialization, next step is to establish the connection. Call the method:
+```javascript
+wsclient.connect(callback);
+```
+`**Example:**`<br/>
+```javascript
+wsclient.connect(onconnected);
+function onconnected(isauthenticated){
+//Your staff goes here
+}
+```
+If the connection is successfully established, the callback function will be called with _**"true"**_ as argument.
