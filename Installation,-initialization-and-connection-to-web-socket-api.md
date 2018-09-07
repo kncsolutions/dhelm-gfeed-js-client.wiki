@@ -20,8 +20,11 @@ _**Parameters:**_<br/>
 
 | Parameter Name | Type | Description|
 |:---|:---|:---|
-|  **_auto_reconnect_**  | boolean |  By default the client will automatically try to reconnect.<br/> If set to _**false**_ , auto reconnection attempts will not be made.|
-|  **_multiplier_**  | integer |  Multliper to increase the duration of delay to receive <br/>the responses with longer length. The default value is 30|
+|  **_auto_reconnect_**  | boolean |  By default the client will automatically try to reconnect.<br/> If set to _**false**_ , auto re connection attempts will not be made.|
+|  **_multiplier_**  | integer |  Multiplier to increase the duration of delay to receive <br/>the responses with longer length. The default value is 30.|
+|  **_synchronization_delay_**  | integer |  The delay required to receive response for a request. Default value is 1000.|
+|  **_function_release_time_**  | integer |  The systematic delay between subsequent calls to the same function. Default value is 100.|
+
 
 
 After initialization, next step is to establish the connection. Call the method:
