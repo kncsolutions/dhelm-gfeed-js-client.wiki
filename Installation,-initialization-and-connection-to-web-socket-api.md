@@ -21,7 +21,7 @@ _**Parameters:**_<br/>
 | Parameter Name | Type | Description|
 |:---|:---|:---|
 |  **_auto_reconnect_**  | boolean |  By default the client will automatically try to reconnect.<br/> If set to _**false**_ , auto reconnection attempts will not be made.|
-|  **_auto_reconnect_**  | boolean |  By default the client will automatically try to reconnect.<br/> If set to _**false**_ , auto reconnection attempts will not be made.|
+|  **_multiplier_**  | integer |  Multliper to increase the duration of delay to receive <br/>the responses with longer length. The default value is 30|
 
 
 After initialization, next step is to establish the connection. Call the method:
