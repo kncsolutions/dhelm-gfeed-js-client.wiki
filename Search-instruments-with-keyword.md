@@ -35,3 +35,10 @@ _**Sample response**_<br/>
 "MessageType":"InstrumentsOnSearchResult"
 }
 ```
+### Parameter details
+**Mandatory parameters:**
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
+|  **_search_word_**  | String |The search key word|
