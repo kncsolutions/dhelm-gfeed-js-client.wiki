@@ -55,7 +55,7 @@ rice":298.1,"BuyQty":2980,"SellPrice":298.45,"SellQty":1835}],
 
 | Parameter Name | Type |Description|
 |:---|:---|:---|
-|max|number|The maximum number of records to be fetched|
+|_**max**_|number|The maximum number of records to be fetched|
 ### callback
 The call back function to get the response. In the example it is _**show_historical_tick(response)**_.
 
@@ -98,3 +98,22 @@ tionLot":1,"TradedQty":22922686,"OpenInterest":0,"Open":296.5,"High":298.85,"Low
 }],
 "MessageType":"HistoryOHLCResult"}
 ```
+## Parameter details
+### param
+**Mandatory fields:**<br/>
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
+|_**instrument_identifier**_|String|The unique identifier for the instrument which you get from the responses of either [getInstruments(param,callback)](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-instruments-listed-in-an-exchange) or [getInstrumentsOnSearch(param,callback)](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Search-instruments-with-keyword) functions.
+|_**periodicity**_|String|Valid values are from "HOUR"."MINUTE"."DAY","WEEK", or "MONTH".|
+|  **_from_**  | number |The from time in unix timestamp|
+|  **_to_**  | number |The from time in unix timestamp|
+
+**Optional fields:**<br/>
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|_**max**_|number|The maximum number of records to be fetched|
+### callback
+The call back function to get the response. In the example it is _**show_historical_ohlc(response)**_.
