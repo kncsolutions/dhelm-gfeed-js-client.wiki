@@ -1,4 +1,5 @@
-# getLastQuote(param,callback)
+# Get last quote of a single instrument.
+## getLastQuote(param,callback)
 To get detailed information about last quote call the function **getLastQuote(param,callback)**.<br/>
 
 _**Example:**_<br/>
@@ -59,3 +60,39 @@ function show_last_quote(response){
 
 ### callback
 The call back function to get the response. In the example it is _**show_last_quote(response)**_.
+
+# Get last quote of multiple instruments.
+## getLastQuoteArray(param,callback)
+To get last quotes of multiple instruments in a single call use the function **getLastQuoteArray(param,callback)**.<br/>
+_**Example:**_<br/>
+```javascript
+var wsclient = new DhelmGfeed({
+	api_key: "<apikey>",
+	ws_url: "<wsurl>"
+});
+wsclient.connect(onconnected);
+function onconnected(isauthenticated){
+  if(isauthenticated==true){
+    wsclient.getLastQuoteArray({
+      exchange: "NSE",
+      instrument_identifiers:["SBIN","INFY","BEPL"],
+    },show_last_quote_array);
+  }
+}
+//
+//
+function show_last_quote_array(response){
+  console.log("\n\n*****LAST QUOTE ARRAY*****\n\n");
+   console.log(response);
+}
+```
+### Sample Response
+```json
+{
+"Result":[
+{"Exchange":"NSE","InstrumentIdentifier":"BEPL","LastTradeTime":1508320899,"ServerTime":1508320899,"AverageTradedPrice":43.81,"BuyPrice":43.2,"BuyQty":36000,"Close":44.75,"High":44.6,"Low":43.0,"LastTradePrice":43.2,"LastTradeQty":0,"Open":44.35,"OpenInterest":50052000,"QuotationLot":1.0,"SellPrice":43.3,"SellQty":24000,"TotalQtyTraded":12864000,"Value":563571840.0,"PreOpen":false,"MessageType":"LastQuoteResult"},
+{"Exchange":"NSE","InstrumentIdentifier":"X1_25Jun2015_XX_X","LastTradeTime":1508320899,"ServerTime":1508320899,"AverageTradedPrice":43.81,"BuyPrice":43.2,"BuyQty":36000,"Close":44.75,"High":44.6,"Low":43.0,"LastTradePrice":43.2,"LastTradeQty":0,"Open":44.35,"OpenInterest":50052000,"QuotationLot":1.0,"SellPrice":43.3,"SellQty":24000,"TotalQtyTraded":12864000,"Value":563571840.0,"PreOpen":false,"MessageType":"LastQuoteResult"}
+],
+"MessageType":"LastQuoteArrayResult"
+}
+```
