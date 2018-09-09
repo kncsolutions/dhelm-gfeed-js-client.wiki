@@ -5,3 +5,4 @@
 5. [Get instruments listed in an exchange](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-instruments-listed-in-an-exchange)
 6. [getLastQuote(param,callback)](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Last-Quote)
 7. [Get snapshot data](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-snapshot-data)
+8. [Get historical data](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-historical-data)
