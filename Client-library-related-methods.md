@@ -8,3 +8,6 @@ A delay is required in between making a request and getting the response. The de
 
 ### setFunctionReleaseTime(value)
 When you call a function there is a lock in period. Before that time you cannot call the same function once again. The default lock in time is _**100 ms**_. With the _**setFunctionReleaseTime**_ function you can override that lock in time.
+
+### setMultiplier(value)
+For certain functions response time will be higher than usual. To receive the response successfully, the delay between request and response is multiplied by a factor. The default value is _**30**_. To set a multiplication factor of your choice use the _**setMultiplier**_ function.
