@@ -49,6 +49,7 @@ The call back function to get the response. In the example it is _**show_instrum
 ## Get Products
 ### getProducts(param,callback)
 To get the products for an exchange(e.g NIFTY) use the _**getProducts(param,callback)**_ function.<br/>
+_**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
 	api_key: "<apikey>",
@@ -96,7 +97,8 @@ The call back function to get the response. In the example it is _**show_product
 [[Go to Top]](#table-of-contents)
 ## Get Expiry Dates
 getExpiryDates(param,callback)
-To get the expiry dates for different products of an exchange use the _**getExpiryDates(param,callback)**_ function.
+To get the expiry dates for different products of an exchange use the _**getExpiryDates(param,callback)**_ function.<br/>
+_**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
 	api_key: "<apikey>",
@@ -144,6 +146,7 @@ The call back function to get the response. In the example it is _**show_expiryd
 ## Get Option Types
 ### getOptionTypes(param,callback)
 To get the option types available use the _**getOptionTypes(param,callback)**_function.<br/>
+_**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
 	api_key: "<apikey>",
@@ -193,6 +196,7 @@ The call back function to get the response. In the example it is _**show_option_
 ## Get Strike Prices
 ### getStrikePrices(param,callback)
 To get all the strike prices use the getStrikePrices(param,callback) _**function**_.<br/>
+_**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
 	api_key: "<apikey>",
