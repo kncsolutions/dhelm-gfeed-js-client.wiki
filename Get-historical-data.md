@@ -1,5 +1,5 @@
 # getHistoricalTick(param,callback)
-To get historical tick data use the function _**getHistoricalTick(param,callback)**_.
+To get historical tick data use the function _**getHistoricalTick(param,callback)**_.<br/>
 _**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
