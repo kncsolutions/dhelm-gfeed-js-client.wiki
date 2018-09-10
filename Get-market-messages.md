@@ -1,5 +1,5 @@
-## getMarketMessag(param,callback)
-To get the last messages (Market Messages) related to the selected exchange  call the function _**getMarketMessag(param,callback)**_.<br/>
+## getMarketMessage(param,callback)
+To get the last messages (Market Messages) related to the selected exchange  call the function _**getMarketMessage(param,callback)**_.<br/>
 _**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
