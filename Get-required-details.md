@@ -1,0 +1,2 @@
+To extract  data in filtered way, certain details are necessary. E.g. to extract the listed instruments for an exchange in a filtered way, you have to pass certain [optional parameters]https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-instruments-listed-in-an-exchange#parameter-details).<br/>
+In this section, the guidelines to extract the valid values for optional parameters is described.<br/>
