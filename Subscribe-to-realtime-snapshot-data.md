@@ -37,6 +37,7 @@ Low":289.95,"Close":290.15,"MessageType":"RealtimeSnapshotResult"}
 |  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
 |_**instrument_identifier**_|String|The unique identifier for the instrument which you get from the responses of either [getInstruments(param,callback)](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-instruments-listed-in-an-exchange) or [getInstrumentsOnSearch(param,callback)](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Search-instruments-with-keyword) functions.|
 |**_periodicity_** |String|The peridocity.Valid value is either "MINUTE" or "HOUR".|
+
 **Optional fields:**<br/>
 
 | Parameter Name | Type |Description|
