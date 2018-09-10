@@ -60,7 +60,7 @@ rice":298.1,"BuyQty":2980,"SellPrice":298.45,"SellQty":1835}],
 The call back function to get the response. In the example it is _**show_historical_tick(response)**_.
 
 # getHistoricalOHLC(param,callback)
-To get the historical ohlc data use the function_** getHistoricalOHLC(param,callback)**_.<br/>
+To get the historical ohlc data use the function _**getHistoricalOHLC(param,callback)**_.<br/>
 _**Example:**_<br/>
 ```javascript
 var wsclient = new DhelmGfeed({
