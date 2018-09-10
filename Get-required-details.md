@@ -119,3 +119,25 @@ function show_expirydates(response){
   console.log(response);
 }
 ```
+## Sample Response
+```json
+{"Request":{"Exchange":"NFO","InstrumentType":"FUTIDX","Product":"BANKNIFTY","Me
+ssageType":"GetExpiryDates"},"Result":[{"Value":"25OCT2018"},{"Value":"27SEP2018
+"},{"Value":"29NOV2018"}],"MessageType":"ExpiryDatesResult"}
+```
+## Parameter details
+**Mandatory parameters:**
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
+
+**Optional fields:**<br/>
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|_**instrument_type**_|String|E.g FUTIDX, OPTIDX|
+|_**product**_|String|The product, e.g. NIFTY,BANKNIFTY etc|
+### callback
+The call back function to get the response. In the example it is _**show_products(response)**_.<br/>
+[[Go to Top]](#table-of-contents)
