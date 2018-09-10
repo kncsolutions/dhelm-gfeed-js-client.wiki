@@ -92,5 +92,30 @@ alue":"INDIAVIX"},{"Value":"ACC"},
 |:---|:---|:---|
 |_**instrument_type**_|String|E.g FUTIDX, OPTIDX|
 ### callback
-The call back function to get the response. In the example it is _**show_instruments(response)**_.<br/>
+The call back function to get the response. In the example it is _**show_products(response)**_.<br/>
 [[Go to Top]](#table-of-contents)
+## Get Expiry Dates
+getExpiryDates(param,callback)
+To get the expiry dates for different products of an exchange use the _**getExpiryDates(param,callback)**_ function.
+```javascript
+var wsclient = new DhelmGfeed({
+	api_key: "<apikey>",
+	ws_url: "<wsurl>"
+});
+wsclient.connect(onconnected);
+function onconnected(isauthenticated){
+  if(isauthenticated==true){
+    wsclient.getExpiryDates({
+      exchange: "NFO",
+      instrument_type:"FUTIDX",
+      product: "BANKNIFTY"
+    },show_expirydates);
+   
+  }
+}
+//example callback function for getProduct
+function show_expirydates(response){
+  console.log("\n\n*****EXPIRY DATES*****\n\n");
+  console.log(response);
+}
+```
