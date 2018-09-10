@@ -16,10 +16,10 @@ function onconnected(isauthenticated){
     },show_instruments);
   }
 }
-//
-function show_instruments(response){
-  console.log("\n\n*****LIST OF INSTRUMENTS ON SEARCH*****\n\n");
-   console.log(response);
+//example callback function for getInstrumentTypes
+function show_instrument_types(response){
+  console.log("\n\n*****INSTRUMENT TYPES*****\n\n");
+  console.log(response);
 }
 ```
 ## Sample Response
