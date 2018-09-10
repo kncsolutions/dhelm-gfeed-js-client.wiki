@@ -11,3 +11,5 @@ When you call a function there is a lock in period. Before that time you cannot 
 
 ### setMultiplier(value)
 For certain functions response time will be higher than usual. To receive the response successfully, the delay between request and response is multiplied by a factor. The default value is _**30**_. To set a multiplication factor of your choice use the _**setMultiplier**_ function.
+
+**[NB : To get the best result, play with the client library and tune the values as per your requirements.]**
