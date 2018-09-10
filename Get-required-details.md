@@ -93,3 +93,4 @@ alue":"INDIAVIX"},{"Value":"ACC"},
 |_**instrument_type**_|String|E.g FUTIDX, OPTIDX|
 ### callback
 The call back function to get the response. In the example it is _**show_instruments(response)**_.<br/>
+[[Go to Top]](#table-of-contents)
