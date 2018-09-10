@@ -1,4 +1,4 @@
-## getExchangeMessag(param,callback)
+## getExchangeMessage(param,callback)
 To get the last messages (Exchange Messages) related to the selected exchange  call the function _**getExchangeMessag(param,callback)**_.<br/>
 _**Example:**_<br/>
 ```javascript
