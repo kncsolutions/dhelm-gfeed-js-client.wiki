@@ -9,3 +9,24 @@ In this section, the guidelines to extract the valid values for optional paramet
 ## Get Instrument Types
 ### getInstrumentTypes(param,callback)
 The instruments listed in an exchange might have **instrument type ** associated with it.E.g. _**OPTIDX, FUTIDX**_. To get the list of valid instrument types use the function _**getInstrumentTypes(param,callback)**_.
+
+_**Example:**_<br/>
+```javascript
+var wsclient = new DhelmGfeed({
+	api_key: "<apikey>",
+	ws_url: "<wsurl>"
+});
+wsclient.connect(onconnected);
+function onconnected(isauthenticated){
+  if(isauthenticated==true){
+   wsclient.getInstrumentTypes({
+      exchange: "NFO",
+      },show_instrument_types);
+  }
+}
+//
+function show_instruments(response){
+  console.log("\n\n*****LIST OF INSTRUMENTS ON SEARCH*****\n\n");
+   console.log(response);
+}
+```
