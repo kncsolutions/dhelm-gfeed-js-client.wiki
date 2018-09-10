@@ -141,3 +141,52 @@ ssageType":"GetExpiryDates"},"Result":[{"Value":"25OCT2018"},{"Value":"27SEP2018
 ### callback
 The call back function to get the response. In the example it is _**show_expirydates(response)**_.<br/>
 [[Go to Top]](#table-of-contents)
+## Get Option Types
+### getOptionTypes(param,callback)
+To get the option types available use the _**getOptionTypes(param,callback)**_function.<br/>
+```javascript
+var wsclient = new DhelmGfeed({
+	api_key: "<apikey>",
+	ws_url: "<wsurl>"
+});
+wsclient.connect(onconnected);
+function onconnected(isauthenticated){
+  if(isauthenticated==true){
+     wsclient.getOptionTypes({
+      exchange: "NFO",
+      instrument_type:"FUTIDX",
+      product: "BANKNIFTY",
+      expiry:"25OCT2018"
+    },show_option_types);
+   
+  }
+}
+//example callback function for getProduct
+function show_option_types(response){
+  console.log("\n\n*****OPTION TYPES*****\n\n");
+  console.log(response);
+}
+```
+## Sample Response
+```json
+{"Request":{"Exchange":"NFO","InstrumentType":"FUTIDX","Product":"BANKNIFTY","Ex
+piry":"25OCT2018","MessageType":"GetOptionTypes"},"Result":[{"Value":"FF"},{"Val
+ue":"XX"}],"MessageType":"OptionTypesResult"}
+```
+## Parameter details
+**Mandatory parameters:**
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
+
+**Optional fields:**<br/>
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|_**instrument_type**_|String|E.g FUTIDX, OPTIDX|
+|_**product**_|String|The product, e.g. NIFTY,BANKNIFTY etc|
+|_**expiry**_|String|The expiry date, e.g. 25OCT2018|
+### callback
+The call back function to get the response. In the example it is _**show_option_types(response)**_.<br/>
+[[Go to Top]](#table-of-contents)
