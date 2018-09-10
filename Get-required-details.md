@@ -44,8 +44,8 @@ function show_instruments(response){
 |:---|:---|:---|
 |  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
 ### callback
-The call back function to get the response. In the example it is _**show_instruments(response)**_.
-
+The call back function to get the response. In the example it is _**show_instruments(response)**_.<br/>
+[[Go to Top]](#table-of-contents)
 ## Get Products
 ### getProducts(param,callback)
 To get the products for an exchange(e.g NIFTY) use the _**getProducts(param,callback)**_ function.<br/>
@@ -79,3 +79,17 @@ alue":"INDIAVIX"},{"Value":"ACC"},
 ],
 "MessageType":"ProductsResult"}
 ```
+## Parameter details
+**Mandatory parameters:**
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|  **_exchange_**  | String |The name of the exchange. The valid names can be found by calling the<br/> [getExchanges](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-Subscribed-Exchanges) function|
+
+**Optional fields:**<br/>
+
+| Parameter Name | Type |Description|
+|:---|:---|:---|
+|_**instrument_type**_|String|E.g FUTIDX, OPTIDX|
+### callback
+The call back function to get the response. In the example it is _**show_instruments(response)**_.<br/>
