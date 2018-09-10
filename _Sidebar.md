@@ -12,3 +12,4 @@
 12. [Get exchange messages](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Get-exchange-messages)
 13. [Subscribe to realtime data](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Subscribe-to-realtime-data)
 14. [Subscribe to realtime snapshot data](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Subscribe-to-realtime-snapshot-data)
+15. [Glossary of functions](https://github.com/kncsolutions/dhelm-gfeed-js-client/wiki/Glossary-of-functions)
