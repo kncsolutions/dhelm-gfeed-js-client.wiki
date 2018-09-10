@@ -1,6 +1,9 @@
 # Installation
+npm i dhelmgfeedclient
 # Initialize the client:
 ```javascript
+var DhelmGfeed = require("dhelmgfeedclient").DhelmGfeed;
+var CONSTANTS = require("dhelmgfeedclient").CONSTANTS;
 var wsclient = new DhelmGfeed({
 	api_key: "<API KEY>",
 	ws_url: "<WEB SOCKET ENDPOINT URL>"
