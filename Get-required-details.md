@@ -139,5 +139,5 @@ ssageType":"GetExpiryDates"},"Result":[{"Value":"25OCT2018"},{"Value":"27SEP2018
 |_**instrument_type**_|String|E.g FUTIDX, OPTIDX|
 |_**product**_|String|The product, e.g. NIFTY,BANKNIFTY etc|
 ### callback
-The call back function to get the response. In the example it is _**show_products(response)**_.<br/>
+The call back function to get the response. In the example it is _**show_expirydates(response)**_.<br/>
 [[Go to Top]](#table-of-contents)
