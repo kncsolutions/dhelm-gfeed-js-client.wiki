@@ -30,3 +30,17 @@ function show_instruments(response){
    console.log(response);
 }
 ```
+## Sample Response
+```json
+{"Request":{"Exchange":"NFO","MessageType":"GetInstrumentTypes"},"Result":[{"Val
+ue":"FUTIDX"},{"Value":"FUTIVX"},{"Value":"FUTSTK"},{"Value":"OPTIDX"},{"Value":
+"OPTSTK"}],"MessageType":"InstrumentTypesResult"}
+request: *****{"MessageType":"GetProducts","Exchange":"NFO"}*****
+request: *****{"MessageType":"GetExpiryDates","Exchange":"NFO","InstrumentType":
+"FUTIDX","Product":"BANKNIFTY"}*****
+{"Request":{"Exchange":"NFO","InstrumentType":"FUTIDX","Product":"BANKNIFTY","Me
+ssageType":"GetExpiryDates"},"Result":[{"Value":"25OCT2018"},{"Value":"27SEP2018
+"},{"Value":"29NOV2018"}],
+"MessageType":"ExpiryDatesResult"
+}
+```
